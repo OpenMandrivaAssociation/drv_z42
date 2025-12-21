@@ -9,6 +9,11 @@ Source:		http://www.xs4all.nl/~pastolk/%{name}-%{version}.tar.gz
 Source1:	z42-2.png
 Source2:	lexmark.png
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	imagemagick
 BuildRequires:	pkgconfig(gtk+-2.0)
 
